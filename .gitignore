@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+.venv/
+# raw CAS data is downloaded separately (see README)
+data/
